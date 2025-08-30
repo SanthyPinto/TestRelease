@@ -1,2 +1,2 @@
 # TestRelease
-My first package pip.
+My first pip package.

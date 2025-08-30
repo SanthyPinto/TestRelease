@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: TestRelease
+Version: 0.1.0
+Summary: A simple pip greeting package
+Home-page: https://github.com/SanthyPinto/TestRelease
+Author: Santiago Pinto
+Author-email: israsta2020@gmail.com
+Dynamic: author
+Dynamic: author-email
+Dynamic: home-page
+Dynamic: summary
